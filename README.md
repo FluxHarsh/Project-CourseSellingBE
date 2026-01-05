@@ -110,7 +110,7 @@ dotenv
 
 This project is backend-only
 No frontend is included yet
-Designed to be easily extendable with a frontend or mobile client
+Designed to be easily extendable with a frontend or mobile application
 
 🤝 **Feedback**
 
