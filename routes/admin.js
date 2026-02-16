@@ -6,8 +6,6 @@ const  { JWT_ADMIN_PASSWORD } = require("../config");
 const { adminMiddleware } = require("../middleware/admin");
 const bcrypt = require('bcrypt')
 
-
-
 adminRouter.post("/signup", async function(req, res) {
 
     const email = req.body.email
